@@ -92,4 +92,13 @@ I develop and test this project using manufacturer examples, technical documenta
 - [ ] Add two ultrasonic range sensors and test obstacle detection.
 - [ ] Explore onboard Linux, LiDAR and ROS 2 when the system needs them.
 
+## Known limitations
+
+- Gyro health will be checked at startup. Communication failures during operation will be logged for diagnostics but will not automatically stop the rover.
+- No heartbeat will be implemented between the microcontroller and motor controller at this stage.
+
+Accepted for now: small chassis, supervised testing only.
+
+## Disclaimer
+
 This is an experimental hobby rover, not a passenger-carrying lift or certified safety system. The main file is not empty, despite being called empty.c. No lift engineers were harmed during the development of this project. Only their patience.
