@@ -75,6 +75,8 @@ Two independent issues prevented the sensor from being detected:
 
 ## Code origins
 
+I develop and test this project using manufacturer examples, technical documentation and AI-assisted coding/debugging as part of my learning process.
+
 - `firmware/BSP/key.c`: button debounce code from the Yahboom KEY example.
   I added `Key_Handle()` and the `k1_tapped` flag.
 - `firmware/empty.c`: my application code: movement sequence, K1 start/stop, gyro polling.
