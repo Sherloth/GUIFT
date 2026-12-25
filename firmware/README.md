@@ -1,6 +1,6 @@
 # Firmware
 
-The final working CCS project lives on the development PC. Mostly modifed/integrated Yahboom training files.
+The final working CCS project lives on the development PC. Built on Yahboom's KEY example, with my own application code and gyro driver. See Code origins in the main README.
 
 ## Development environment
 - TI Code Composer Studio Theia 15.1
