@@ -85,10 +85,11 @@ I develop and test this project using manufacturer examples, technical documenta
 
 ## Next milestones
 
+- [ ] Implement startup self-tests, automatic gyro calibration, visual and audible status indications, and movement lockout on failure.
 - [ ] Verify stationary gyro calibration and orientation.
 - [ ] Measure repeatability of known 90°/180° turns.
 - [ ] Replace time-based turns with angle-based control.
 - [ ] Add two ultrasonic range sensors and test obstacle detection.
 - [ ] Explore onboard Linux, LiDAR and ROS 2 when the system needs them.
 
-This is an experimental hobby rover, not a passenger-carrying lift or certified safety system. Development and testing are carried out on the small chassis; the wider guide-less lift concept is a motivation, not an achieved system.
+This is an experimental hobby rover, not a passenger-carrying lift or certified safety system. The main file is not empty, despite being called empty.c. No lift engineers were harmed during the development of this project. Only their patience.
